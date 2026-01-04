@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Auth;
 
 class TicketController extends Controller
 {
-    // READ: Membaca balasan admin & list pesan
+    // READ: Membaca balasan aduusmin & list pesan
     public function index()
     {
         $tickets = Ticket::where('user_id', Auth::id())->latest()->get();
